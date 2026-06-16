@@ -1,0 +1,2 @@
+antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski
+frozenset({'liquor'}),frozenset({'bottled beer'}),0.010481493612839829,0.06649197510645267,0.005895840157222404,0.5625,8.459667487684728,1.0,0.005198904944839015,2.1337326283281084,0.8911324432674979,0.08294930875576036,0.5313377192982456,0.32558497536945813
